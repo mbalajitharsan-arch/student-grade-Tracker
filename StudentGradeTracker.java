@@ -18,7 +18,7 @@ public class StudentGradeTracker {
        
         for (int i = 0; i < n; i++) {
 
-            sc.nextLine(); // clear buffer
+            sc.nextLine(); 
 
             System.out.print("\nEnter student name: ");
             names[i] = sc.nextLine();
